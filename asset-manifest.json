@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/SmartMarket-Kenya-/static/css/main.91a4d0c6.css",
+    "main.js": "/SmartMarket-Kenya-/static/js/main.26e9aaf9.js",
+    "static/js/206.0df2a5df.chunk.js": "/SmartMarket-Kenya-/static/js/206.0df2a5df.chunk.js",
+    "static/media/Smartthermostat.jpg": "/SmartMarket-Kenya-/static/media/Smartthermostat.784ce9741697d28da2df.jpg",
+    "static/media/Bluetoothspeaker.jpg": "/SmartMarket-Kenya-/static/media/Bluetoothspeaker.c1f4d3befa8a495d062e.jpg",
+    "static/media/Officechair.jpg": "/SmartMarket-Kenya-/static/media/Officechair.bccac71d3139d79a0acb.jpg",
+    "static/media/LEDmonitor.jpg": "/SmartMarket-Kenya-/static/media/LEDmonitor.16b302d70f84c0e7da1c.jpg",
+    "static/media/Mechanicalkeyboard.jpg": "/SmartMarket-Kenya-/static/media/Mechanicalkeyboard.d9a285c7d2b5d8beee93.jpg",
+    "static/media/Digitalcamera.jpg": "/SmartMarket-Kenya-/static/media/Digitalcamera.ab1cfbf06209c4419aa2.jpg",
+    "static/media/Desklamp.jpg": "/SmartMarket-Kenya-/static/media/Desklamp.9161f54334bdf81c6811.jpg",
+    "static/media/Tabletpro.avif": "/SmartMarket-Kenya-/static/media/Tabletpro.9a2bbf88c25c7fabf4db.avif",
+    "static/media/Phonex.jpg": "/SmartMarket-Kenya-/static/media/Phonex.bfb8bc2cb3ec680cbecb.jpg",
+    "static/media/Portableprojector.jpg": "/SmartMarket-Kenya-/static/media/Portableprojector.ba971d44751c97f50053.jpg",
+    "static/media/Gamingchair.avif": "/SmartMarket-Kenya-/static/media/Gamingchair.af94b7e46a20ca837a0e.avif",
+    "static/media/Electrickettle.webp": "/SmartMarket-Kenya-/static/media/Electrickettle.5d0515571b11b78c6a61.webp",
+    "static/media/Laptoppro.webp": "/SmartMarket-Kenya-/static/media/Laptoppro.31528b2848a017cdbc62.webp",
+    "static/media/Coffeemaker.webp": "/SmartMarket-Kenya-/static/media/Coffeemaker.94cc0653711b1a773de5.webp",
+    "static/media/Smartlightbulb.jpeg": "/SmartMarket-Kenya-/static/media/Smartlightbulb.5cf1d6c883d607c9c8d6.jpeg",
+    "static/media/Externalharddrive.webp": "/SmartMarket-Kenya-/static/media/Externalharddrive.bb038705c317bfa9726e.webp",
+    "index.html": "/SmartMarket-Kenya-/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.91a4d0c6.css",
+    "static/js/main.26e9aaf9.js"
+  ]
+}
